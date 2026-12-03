@@ -1,0 +1,10 @@
+-r requirements.txt
+torch>=2.1
+torchvision>=0.16
+timm>=0.9
+segmentation-models-pytorch>=0.3
+opencv-python>=4.8
+SimpleITK>=2.3
+remotezip>=0.12
+requests>=2.31
+Pillow>=10.0

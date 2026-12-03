@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Average Safety Hides Unsafe Patients in Automatic Fetal Ultrasound Biometry"
+authors:
+  - family-names: Ahmed
+    given-names: Hafiz Ali
+    affiliation: "The Superior University, Lahore, Pakistan"
+    orcid: "https://orcid.org/0009-0006-1493-8982"
+  - family-names: Jaffar
+    given-names: Arfan
+    affiliation: "The Superior University, Lahore, Pakistan"
+license: MIT
+type: software
